@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.ceutfeti.app",
-    "sha256_cert_fingerprints": ["47:C8:9D:55:4F:2C:27:50:02:B4:09:63:75:57:AF:DB:7E:29:BF:4C:DA:92:8E:EB:D6:10:FA:63:C5:67:31:A2"]
+    "sha256_cert_fingerprints": ["AF:1E:CB:0C:1C:F8:5C:94:65:53:2F:38:BD:AC:1A:48:71:E5:A8:9D:71:A7:BF:A9:36:2A:2D:24:77:A9:B5"]
   }
 }]
