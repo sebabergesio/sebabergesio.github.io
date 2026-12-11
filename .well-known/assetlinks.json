@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.ceutfeti.app",
+    "sha256_cert_fingerprints": ["47:C8:9D:55:4F:2C:27:50:02:B4:09:63:75:57:AF:DB:7E:29:BF:4C:DA:92:8E:EB:D6:10:FA:63:C5:67:31:A2"]
+  }
+}]
